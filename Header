@@ -1,0 +1,11 @@
+class lineType
+{
+
+void lineEquator();
+bool vert();
+bool hori();
+bool para();
+bool perp();
+void lineEqualizer();
+void inter();
+}
